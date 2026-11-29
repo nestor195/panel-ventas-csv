@@ -1,0 +1,10 @@
+﻿Fecha;Producto;Cantidad;Precio;Región
+15/03/2026;Mouse;2;"1.234,50";Córdoba
+2026-03-16;Teclado;1;54000;Mendoza
+31/02/2026;Fecha imposible;1;100;Córdoba
+17/03/2026;;1;100;Córdoba
+18/03/2026;Sin unidades;0;100;Córdoba
+19/03/2026;Precio malo;1;abc;Córdoba
+20/03/2026;Decimales;3;$ 99,90;
+
+;;;;
