@@ -1,0 +1,431 @@
+fecha,producto,categoria,region,vendedor,unidades,precio_unitario
+2026-01-05,Auriculares USB,Periféricos,Santa Fe,Andrés Vera,2,31300
+2026-01-06,SSD 500GB,Almacenamiento,Santa Fe,Andrés Vera,10,60800
+2026-01-06,Switch 8 puertos,Redes,Córdoba,Lucía Fernández,6,28300
+2026-01-11,"Monitor 27"" 144Hz",Monitores,Buenos Aires,Sofía Luna,2,383950
+2026-01-12,Teclado mecánico,Periféricos,Córdoba,Martín Gómez,10,53500
+2026-01-17,Webcam Full HD,Periféricos,Santa Fe,Andrés Vera,10,40900
+2026-01-19,Mouse inalámbrico,Periféricos,Córdoba,Martín Gómez,4,18100
+2026-01-24,Auriculares USB,Periféricos,Córdoba,Lucía Fernández,6,32200
+2026-01-25,"Notebook 15"" Ryzen 5",Notebooks,Buenos Aires,Sofía Luna,5,870950
+2026-01-26,"Notebook 14"" i5",Notebooks,Córdoba,Lucía Fernández,1,926700
+2026-01-27,Mouse inalámbrico,Periféricos,Buenos Aires,Diego Paz,6,18500
+2026-01-29,Webcam Full HD,Periféricos,Córdoba,Martín Gómez,1,41250
+2026-01-31,Mouse inalámbrico,Periféricos,Mendoza,Julieta Moreno,6,18850
+2026-01-31,Teclado mecánico,Periféricos,Tucumán,Pablo Ledesma,4,55250
+2026-02-03,"Monitor 27"" 144Hz",Monitores,Santa Fe,Andrés Vera,1,378950
+2026-02-04,"Monitor 27"" 144Hz",Monitores,Buenos Aires,Carla Ruiz,2,384350
+2026-02-04,Mouse inalámbrico,Periféricos,Buenos Aires,Sofía Luna,6,19200
+2026-02-04,Router WiFi 6,Redes,Tucumán,Pablo Ledesma,3,87700
+2026-02-06,"Monitor 27"" 144Hz",Monitores,Buenos Aires,Carla Ruiz,1,383450
+2026-02-06,"Monitor 27"" 144Hz",Monitores,Mendoza,Julieta Moreno,2,391250
+2026-02-06,"Notebook Gamer 16""",Notebooks,Córdoba,Lucía Fernández,3,1621000
+2026-02-08,SSD 500GB,Almacenamiento,Buenos Aires,Carla Ruiz,2,62100
+2026-02-09,Auriculares USB,Periféricos,Mendoza,Julieta Moreno,6,32250
+2026-02-10,Switch 8 puertos,Redes,Buenos Aires,Sofía Luna,10,29350
+2026-02-10,Teclado mecánico,Periféricos,Córdoba,Martín Gómez,6,55050
+2026-02-11,Router WiFi 6,Redes,Buenos Aires,Diego Paz,2,87450
+2026-02-13,Router WiFi 6,Redes,Buenos Aires,Diego Paz,10,87500
+2026-02-14,Switch 8 puertos,Redes,Santa Fe,Andrés Vera,1,29550
+2026-02-15,"Monitor 24"" IPS",Monitores,Tucumán,Pablo Ledesma,2,207850
+2026-02-16,SSD 500GB,Almacenamiento,Buenos Aires,Diego Paz,4,62850
+2026-02-17,SSD 500GB,Almacenamiento,Buenos Aires,Diego Paz,2,61400
+2026-02-18,Auriculares USB,Periféricos,Córdoba,Martín Gómez,10,32900
+2026-02-18,"Monitor 24"" IPS",Monitores,Buenos Aires,Sofía Luna,2,211450
+2026-02-19,Auriculares USB,Periféricos,Mendoza,Julieta Moreno,6,32550
+2026-02-19,Mouse inalámbrico,Periféricos,Buenos Aires,Sofía Luna,4,18350
+2026-02-20,Router WiFi 6,Redes,Buenos Aires,Diego Paz,10,87900
+2026-02-22,Auriculares USB,Periféricos,Mendoza,Julieta Moreno,10,32950
+2026-02-22,SSD 500GB,Almacenamiento,Tucumán,Pablo Ledesma,4,62400
+2026-02-23,Teclado mecánico,Periféricos,Buenos Aires,Sofía Luna,10,53250
+2026-02-24,Teclado mecánico,Periféricos,Córdoba,Martín Gómez,3,55650
+2026-02-25,Switch 8 puertos,Redes,Córdoba,Martín Gómez,2,29100
+2026-02-27,"Monitor 27"" 144Hz",Monitores,Buenos Aires,Sofía Luna,1,391750
+2026-02-27,Pendrive 128GB,Almacenamiento,Santa Fe,Andrés Vera,2,14600
+2026-02-28,"Notebook 15"" Ryzen 5",Notebooks,Córdoba,Martín Gómez,1,887450
+2026-02-28,Pendrive 128GB,Almacenamiento,Mendoza,Julieta Moreno,6,14800
+2026-02-28,Teclado mecánico,Periféricos,Buenos Aires,Diego Paz,6,54950
+2026-02-28,Teclado mecánico,Periféricos,Mendoza,Julieta Moreno,10,55000
+2026-03-01,Pendrive 128GB,Almacenamiento,Buenos Aires,Sofía Luna,6,14600
+2026-03-01,Pendrive 128GB,Almacenamiento,Córdoba,Martín Gómez,6,15250
+2026-03-01,Switch 8 puertos,Redes,Buenos Aires,Sofía Luna,1,30550
+2026-03-02,Router WiFi 6,Redes,Santa Fe,Andrés Vera,6,88350
+2026-03-04,Mouse inalámbrico,Periféricos,Buenos Aires,Sofía Luna,2,18950
+2026-03-04,Pendrive 128GB,Almacenamiento,Tucumán,Pablo Ledesma,3,15000
+2026-03-09,Webcam Full HD,Periféricos,Córdoba,Lucía Fernández,4,41800
+2026-03-11,"Monitor 27"" 144Hz",Monitores,Buenos Aires,Sofía Luna,5,377950
+2026-03-13,Switch 8 puertos,Redes,Córdoba,Martín Gómez,1,29250
+2026-03-14,SSD 1TB,Almacenamiento,Buenos Aires,Sofía Luna,10,102800
+2026-03-14,Webcam Full HD,Periféricos,Buenos Aires,Sofía Luna,6,42300
+2026-03-15,Router WiFi 6,Redes,Tucumán,Pablo Ledesma,1,90050
+2026-03-16,Router WiFi 6,Redes,Mendoza,Julieta Moreno,10,88550
+2026-03-17,"Notebook Gamer 16""",Notebooks,Mendoza,Julieta Moreno,5,1736300
+2026-03-18,Auriculares USB,Periféricos,Santa Fe,Andrés Vera,2,33000
+2026-03-18,Pendrive 128GB,Almacenamiento,Mendoza,Julieta Moreno,1,15050
+2026-03-19,SSD 1TB,Almacenamiento,Córdoba,Lucía Fernández,4,101650
+2026-03-19,Teclado mecánico,Periféricos,Mendoza,Julieta Moreno,6,55500
+2026-03-20,Pendrive 128GB,Almacenamiento,Santa Fe,Andrés Vera,1,15250
+2026-03-21,Pendrive 128GB,Almacenamiento,Santa Fe,Andrés Vera,10,14550
+2026-03-21,Webcam Full HD,Periféricos,Santa Fe,Andrés Vera,6,42000
+2026-03-22,SSD 500GB,Almacenamiento,Mendoza,Julieta Moreno,10,64100
+2026-03-24,Auriculares USB,Periféricos,Buenos Aires,Sofía Luna,6,33000
+2026-03-24,"Notebook Gamer 16""",Notebooks,Córdoba,Lucía Fernández,2,1736550
+2026-03-24,Switch 8 puertos,Redes,Córdoba,Martín Gómez,3,29450
+2026-03-24,Switch 8 puertos,Redes,Mendoza,Julieta Moreno,2,29100
+2026-03-24,Switch 8 puertos,Redes,Mendoza,Julieta Moreno,10,29300
+2026-03-25,Auriculares USB,Periféricos,Córdoba,Martín Gómez,4,32450
+2026-03-25,Mouse inalámbrico,Periféricos,Córdoba,Martín Gómez,6,18750
+2026-03-25,Pendrive 128GB,Almacenamiento,Mendoza,Julieta Moreno,4,14800
+2026-03-26,"Monitor 24"" IPS",Monitores,Mendoza,Julieta Moreno,1,219550
+2026-03-27,SSD 1TB,Almacenamiento,Buenos Aires,Carla Ruiz,10,98450
+2026-03-29,Teclado mecánico,Periféricos,Córdoba,Martín Gómez,6,54550
+2026-03-31,Webcam Full HD,Periféricos,Buenos Aires,Sofía Luna,4,41500
+2026-04-01,"Monitor 27"" 144Hz",Monitores,Santa Fe,Andrés Vera,2,392850
+2026-04-01,Router WiFi 6,Redes,Santa Fe,Andrés Vera,4,91450
+2026-04-01,SSD 1TB,Almacenamiento,Córdoba,Martín Gómez,6,103750
+2026-04-02,SSD 1TB,Almacenamiento,Mendoza,Julieta Moreno,2,101750
+2026-04-05,Auriculares USB,Periféricos,Buenos Aires,Diego Paz,1,33950
+2026-04-05,Mouse inalámbrico,Periféricos,Santa Fe,Andrés Vera,10,19650
+2026-04-05,Pendrive 128GB,Almacenamiento,Buenos Aires,Sofía Luna,4,15100
+2026-04-06,Auriculares USB,Periféricos,Córdoba,Martín Gómez,6,33600
+2026-04-06,Mouse inalámbrico,Periféricos,Buenos Aires,Sofía Luna,3,18800
+2026-04-06,Mouse inalámbrico,Periféricos,Buenos Aires,Sofía Luna,10,19600
+2026-04-06,SSD 500GB,Almacenamiento,Mendoza,Julieta Moreno,3,65500
+2026-04-06,Teclado mecánico,Periféricos,Buenos Aires,Diego Paz,10,54350
+2026-04-08,Teclado mecánico,Periféricos,Buenos Aires,Sofía Luna,10,55550
+2026-04-09,SSD 1TB,Almacenamiento,Buenos Aires,Carla Ruiz,3,104250
+2026-04-10,Auriculares USB,Periféricos,Mendoza,Julieta Moreno,3,32300
+2026-04-10,Router WiFi 6,Redes,Córdoba,Martín Gómez,6,86650
+2026-04-10,Webcam Full HD,Periféricos,Buenos Aires,Diego Paz,1,42600
+2026-04-13,Webcam Full HD,Periféricos,Tucumán,Pablo Ledesma,6,42150
+2026-04-14,SSD 1TB,Almacenamiento,Buenos Aires,Sofía Luna,2,98800
+2026-04-15,Auriculares USB,Periféricos,Buenos Aires,Carla Ruiz,6,32200
+2026-04-15,Mouse inalámbrico,Periféricos,Buenos Aires,Diego Paz,6,18700
+2026-04-15,Webcam Full HD,Periféricos,Córdoba,Martín Gómez,4,43000
+2026-04-16,Pendrive 128GB,Almacenamiento,Córdoba,Lucía Fernández,4,14950
+2026-04-16,SSD 500GB,Almacenamiento,Santa Fe,Andrés Vera,3,62850
+2026-04-17,"Monitor 27"" 144Hz",Monitores,Córdoba,Lucía Fernández,1,402000
+2026-04-18,Auriculares USB,Periféricos,Córdoba,Lucía Fernández,10,32250
+2026-04-18,Auriculares USB,Periféricos,Tucumán,Pablo Ledesma,2,32650
+2026-04-19,Mouse inalámbrico,Periféricos,Córdoba,Martín Gómez,2,19500
+2026-04-21,Mouse inalámbrico,Periféricos,Buenos Aires,Diego Paz,4,18800
+2026-04-21,Pendrive 128GB,Almacenamiento,Santa Fe,Andrés Vera,10,15000
+2026-04-23,Router WiFi 6,Redes,Buenos Aires,Sofía Luna,4,88350
+2026-04-25,Auriculares USB,Periféricos,Córdoba,Martín Gómez,10,32950
+2026-04-25,Mouse inalámbrico,Periféricos,Buenos Aires,Diego Paz,1,19400
+2026-04-26,"Monitor 27"" 144Hz",Monitores,Córdoba,Lucía Fernández,3,387800
+2026-04-27,Pendrive 128GB,Almacenamiento,Buenos Aires,Sofía Luna,6,15150
+2026-04-27,Router WiFi 6,Redes,Mendoza,Julieta Moreno,2,91400
+2026-04-27,SSD 1TB,Almacenamiento,Córdoba,Martín Gómez,10,102400
+2026-04-28,Mouse inalámbrico,Periféricos,Buenos Aires,Sofía Luna,10,18700
+2026-04-28,Switch 8 puertos,Redes,Buenos Aires,Carla Ruiz,10,30000
+2026-04-28,Switch 8 puertos,Redes,Córdoba,Lucía Fernández,6,30300
+2026-04-29,"Monitor 27"" 144Hz",Monitores,Tucumán,Pablo Ledesma,1,388900
+2026-05-01,Auriculares USB,Periféricos,Mendoza,Julieta Moreno,2,32850
+2026-05-01,Switch 8 puertos,Redes,Mendoza,Julieta Moreno,4,31000
+2026-05-03,Switch 8 puertos,Redes,Córdoba,Lucía Fernández,4,30500
+2026-05-03,Teclado mecánico,Periféricos,Buenos Aires,Diego Paz,2,56800
+2026-05-04,Switch 8 puertos,Redes,Buenos Aires,Sofía Luna,10,31050
+2026-05-06,SSD 1TB,Almacenamiento,Buenos Aires,Carla Ruiz,4,104000
+2026-05-06,SSD 500GB,Almacenamiento,Córdoba,Martín Gómez,10,65550
+2026-05-06,SSD 500GB,Almacenamiento,Santa Fe,Andrés Vera,4,63450
+2026-05-07,Auriculares USB,Periféricos,Buenos Aires,Diego Paz,6,33850
+2026-05-07,Mouse inalámbrico,Periféricos,Buenos Aires,Carla Ruiz,4,19200
+2026-05-07,Router WiFi 6,Redes,Santa Fe,Andrés Vera,1,92350
+2026-05-08,SSD 1TB,Almacenamiento,Buenos Aires,Diego Paz,10,102250
+2026-05-09,Auriculares USB,Periféricos,Mendoza,Julieta Moreno,4,33800
+2026-05-09,Pendrive 128GB,Almacenamiento,Buenos Aires,Sofía Luna,1,15400
+2026-05-11,Auriculares USB,Periféricos,Buenos Aires,Sofía Luna,4,33900
+2026-05-11,"Monitor 24"" IPS",Monitores,Mendoza,Julieta Moreno,1,219900
+2026-05-12,Auriculares USB,Periféricos,Buenos Aires,Sofía Luna,6,34150
+2026-05-13,Switch 8 puertos,Redes,Córdoba,Lucía Fernández,10,30350
+2026-05-16,Teclado mecánico,Periféricos,Buenos Aires,Sofía Luna,3,58050
+2026-05-17,"Monitor 27"" 144Hz",Monitores,Córdoba,Lucía Fernández,2,394300
+2026-05-17,Mouse inalámbrico,Periféricos,Buenos Aires,Diego Paz,2,19600
+2026-05-17,SSD 500GB,Almacenamiento,Buenos Aires,Sofía Luna,10,64950
+2026-05-19,Auriculares USB,Periféricos,Santa Fe,Andrés Vera,2,34450
+2026-05-19,Pendrive 128GB,Almacenamiento,Buenos Aires,Diego Paz,3,14800
+2026-05-19,Router WiFi 6,Redes,Córdoba,Martín Gómez,2,88250
+2026-05-20,Webcam Full HD,Periféricos,Santa Fe,Andrés Vera,4,41900
+2026-05-21,Switch 8 puertos,Redes,Mendoza,Julieta Moreno,6,29850
+2026-05-21,Webcam Full HD,Periféricos,Buenos Aires,Diego Paz,4,41850
+2026-05-22,"Monitor 27"" 144Hz",Monitores,Tucumán,Pablo Ledesma,1,406850
+2026-05-23,"Monitor 24"" IPS",Monitores,Buenos Aires,Sofía Luna,2,214850
+2026-05-24,Auriculares USB,Periféricos,Mendoza,Julieta Moreno,6,33650
+2026-05-26,Webcam Full HD,Periféricos,Buenos Aires,Sofía Luna,6,42450
+2026-05-27,Router WiFi 6,Redes,Tucumán,Pablo Ledesma,10,90400
+2026-05-28,Auriculares USB,Periféricos,Buenos Aires,Carla Ruiz,2,32650
+2026-05-29,"Monitor 27"" 144Hz",Monitores,Córdoba,Martín Gómez,1,405600
+2026-05-30,Pendrive 128GB,Almacenamiento,Mendoza,Julieta Moreno,3,15350
+2026-05-31,"Monitor 24"" IPS",Monitores,Santa Fe,Andrés Vera,2,220100
+2026-06-01,SSD 1TB,Almacenamiento,Córdoba,Lucía Fernández,6,103700
+2026-06-01,SSD 500GB,Almacenamiento,Santa Fe,Andrés Vera,1,65200
+2026-06-01,Switch 8 puertos,Redes,Mendoza,Julieta Moreno,6,30400
+2026-06-01,Switch 8 puertos,Redes,Tucumán,Pablo Ledesma,1,31050
+2026-06-02,Pendrive 128GB,Almacenamiento,Mendoza,Julieta Moreno,6,15750
+2026-06-02,Teclado mecánico,Periféricos,Buenos Aires,Diego Paz,2,56550
+2026-06-02,Teclado mecánico,Periféricos,Córdoba,Martín Gómez,4,56700
+2026-06-03,Pendrive 128GB,Almacenamiento,Tucumán,Pablo Ledesma,2,15750
+2026-06-03,Teclado mecánico,Periféricos,Córdoba,Lucía Fernández,10,58350
+2026-06-06,Auriculares USB,Periféricos,Mendoza,Julieta Moreno,10,34800
+2026-06-06,SSD 500GB,Almacenamiento,Buenos Aires,Diego Paz,10,65300
+2026-06-07,Mouse inalámbrico,Periféricos,Córdoba,Martín Gómez,2,19150
+2026-06-08,Webcam Full HD,Periféricos,Buenos Aires,Sofía Luna,4,42350
+2026-06-09,"Monitor 24"" IPS",Monitores,Córdoba,Martín Gómez,1,222400
+2026-06-10,Mouse inalámbrico,Periféricos,Buenos Aires,Carla Ruiz,2,19750
+2026-06-10,Router WiFi 6,Redes,Santa Fe,Andrés Vera,2,90850
+2026-06-11,SSD 1TB,Almacenamiento,Buenos Aires,Carla Ruiz,3,102800
+2026-06-11,SSD 500GB,Almacenamiento,Tucumán,Pablo Ledesma,4,66650
+2026-06-12,SSD 500GB,Almacenamiento,Santa Fe,Andrés Vera,3,64900
+2026-06-12,Webcam Full HD,Periféricos,Buenos Aires,Sofía Luna,1,44550
+2026-06-13,"Notebook 15"" Ryzen 5",Notebooks,Santa Fe,Andrés Vera,1,891450
+2026-06-13,Router WiFi 6,Redes,Santa Fe,Andrés Vera,1,90700
+2026-06-13,SSD 500GB,Almacenamiento,Córdoba,Lucía Fernández,1,64250
+2026-06-15,"Monitor 27"" 144Hz",Monitores,Santa Fe,Andrés Vera,2,406000
+2026-06-16,"Notebook 15"" Ryzen 5",Notebooks,Mendoza,Julieta Moreno,1,932200
+2026-06-17,"Monitor 27"" 144Hz",Monitores,Córdoba,Lucía Fernández,1,399450
+2026-06-18,Router WiFi 6,Redes,Buenos Aires,Sofía Luna,1,89550
+2026-06-18,Webcam Full HD,Periféricos,Santa Fe,Andrés Vera,6,42650
+2026-06-19,Switch 8 puertos,Redes,Tucumán,Pablo Ledesma,3,31050
+2026-06-20,Pendrive 128GB,Almacenamiento,Santa Fe,Andrés Vera,4,15450
+2026-06-21,Webcam Full HD,Periféricos,Buenos Aires,Carla Ruiz,1,44100
+2026-06-22,SSD 500GB,Almacenamiento,Buenos Aires,Carla Ruiz,2,65350
+2026-06-23,Mouse inalámbrico,Periféricos,Buenos Aires,Carla Ruiz,2,19900
+2026-06-23,SSD 500GB,Almacenamiento,Buenos Aires,Sofía Luna,3,64900
+2026-06-24,"Monitor 24"" IPS",Monitores,Mendoza,Julieta Moreno,2,225500
+2026-06-25,Teclado mecánico,Periféricos,Santa Fe,Andrés Vera,4,58050
+2026-06-26,"Notebook Gamer 16""",Notebooks,Buenos Aires,Diego Paz,5,1761400
+2026-06-26,Webcam Full HD,Periféricos,Córdoba,Martín Gómez,6,44250
+2026-06-27,"Monitor 27"" 144Hz",Monitores,Tucumán,Pablo Ledesma,3,405350
+2026-06-27,Teclado mecánico,Periféricos,Córdoba,Martín Gómez,3,58800
+2026-06-28,Switch 8 puertos,Redes,Córdoba,Martín Gómez,2,30750
+2026-06-29,SSD 500GB,Almacenamiento,Buenos Aires,Diego Paz,2,64050
+2026-06-30,"Notebook Gamer 16""",Notebooks,Córdoba,Martín Gómez,1,1784850
+2026-06-30,Router WiFi 6,Redes,Santa Fe,Andrés Vera,10,91250
+2026-07-01,Auriculares USB,Periféricos,Buenos Aires,Sofía Luna,1,33450
+2026-07-01,Mouse inalámbrico,Periféricos,Buenos Aires,Diego Paz,1,19400
+2026-07-02,Router WiFi 6,Redes,Córdoba,Lucía Fernández,3,94700
+2026-07-04,Mouse inalámbrico,Periféricos,Mendoza,Julieta Moreno,3,19600
+2026-07-04,Teclado mecánico,Periféricos,Córdoba,Martín Gómez,1,59000
+2026-07-05,"Monitor 27"" 144Hz",Monitores,Mendoza,Julieta Moreno,1,403500
+2026-07-06,Pendrive 128GB,Almacenamiento,Buenos Aires,Sofía Luna,6,15650
+2026-07-06,Webcam Full HD,Periféricos,Santa Fe,Andrés Vera,1,44000
+2026-07-07,Pendrive 128GB,Almacenamiento,Santa Fe,Andrés Vera,4,15850
+2026-07-07,SSD 1TB,Almacenamiento,Santa Fe,Andrés Vera,10,104950
+2026-07-08,Mouse inalámbrico,Periféricos,Buenos Aires,Diego Paz,2,20050
+2026-07-09,SSD 500GB,Almacenamiento,Mendoza,Julieta Moreno,4,64950
+2026-07-10,"Monitor 24"" IPS",Monitores,Santa Fe,Andrés Vera,1,226350
+2026-07-10,"Notebook 15"" Ryzen 5",Notebooks,Córdoba,Lucía Fernández,5,913750
+2026-07-10,SSD 1TB,Almacenamiento,Buenos Aires,Diego Paz,2,105400
+2026-07-13,"Notebook 14"" i5",Notebooks,Tucumán,Pablo Ledesma,5,983850
+2026-07-13,SSD 1TB,Almacenamiento,Córdoba,Lucía Fernández,3,106500
+2026-07-14,Mouse inalámbrico,Periféricos,Buenos Aires,Sofía Luna,1,19800
+2026-07-15,Auriculares USB,Periféricos,Tucumán,Pablo Ledesma,3,34150
+2026-07-16,Teclado mecánico,Periféricos,Buenos Aires,Sofía Luna,3,57400
+2026-07-17,Router WiFi 6,Redes,Buenos Aires,Diego Paz,3,94600
+2026-07-18,Auriculares USB,Periféricos,Córdoba,Lucía Fernández,4,34200
+2026-07-18,Webcam Full HD,Periféricos,Buenos Aires,Sofía Luna,2,44400
+2026-07-19,Webcam Full HD,Periféricos,Buenos Aires,Diego Paz,10,44850
+2026-07-20,Pendrive 128GB,Almacenamiento,Tucumán,Pablo Ledesma,1,15550
+2026-07-20,SSD 500GB,Almacenamiento,Córdoba,Martín Gómez,10,65500
+2026-07-20,Switch 8 puertos,Redes,Córdoba,Lucía Fernández,10,31600
+2026-07-21,Pendrive 128GB,Almacenamiento,Buenos Aires,Diego Paz,1,15850
+2026-07-22,Auriculares USB,Periféricos,Buenos Aires,Sofía Luna,10,34150
+2026-07-22,Router WiFi 6,Redes,Santa Fe,Andrés Vera,1,91150
+2026-07-22,SSD 500GB,Almacenamiento,Mendoza,Julieta Moreno,4,68250
+2026-07-23,"Monitor 24"" IPS",Monitores,Santa Fe,Andrés Vera,2,225450
+2026-07-23,Webcam Full HD,Periféricos,Buenos Aires,Diego Paz,10,43300
+2026-07-25,Auriculares USB,Periféricos,Santa Fe,Andrés Vera,4,34650
+2026-07-26,SSD 1TB,Almacenamiento,Buenos Aires,Sofía Luna,4,107650
+2026-07-28,"Monitor 27"" 144Hz",Monitores,Mendoza,Julieta Moreno,3,397000
+2026-07-29,"Monitor 24"" IPS",Monitores,Santa Fe,Andrés Vera,2,219650
+2026-07-29,Mouse inalámbrico,Periféricos,Córdoba,Lucía Fernández,1,20350
+2026-07-29,SSD 1TB,Almacenamiento,Córdoba,Martín Gómez,2,103200
+2026-07-30,Auriculares USB,Periféricos,Buenos Aires,Carla Ruiz,4,34800
+2026-07-30,Pendrive 128GB,Almacenamiento,Mendoza,Julieta Moreno,2,15350
+2026-07-30,SSD 1TB,Almacenamiento,Buenos Aires,Carla Ruiz,10,103000
+2026-07-31,Switch 8 puertos,Redes,Buenos Aires,Sofía Luna,6,30550
+2026-08-02,Auriculares USB,Periféricos,Mendoza,Julieta Moreno,2,33900
+2026-08-03,"Monitor 27"" 144Hz",Monitores,Tucumán,Pablo Ledesma,2,402900
+2026-08-03,"Notebook 15"" Ryzen 5",Notebooks,Córdoba,Martín Gómez,3,933600
+2026-08-05,Mouse inalámbrico,Periféricos,Córdoba,Lucía Fernández,3,20550
+2026-08-05,Router WiFi 6,Redes,Córdoba,Lucía Fernández,3,94100
+2026-08-05,SSD 1TB,Almacenamiento,Buenos Aires,Diego Paz,10,107350
+2026-08-06,SSD 1TB,Almacenamiento,Córdoba,Martín Gómez,1,105550
+2026-08-07,"Monitor 27"" 144Hz",Monitores,Córdoba,Martín Gómez,1,419000
+2026-08-07,SSD 1TB,Almacenamiento,Santa Fe,Andrés Vera,10,108300
+2026-08-08,Teclado mecánico,Periféricos,Buenos Aires,Diego Paz,6,58150
+2026-08-09,Teclado mecánico,Periféricos,Santa Fe,Andrés Vera,10,58950
+2026-08-10,SSD 1TB,Almacenamiento,Buenos Aires,Diego Paz,10,106900
+2026-08-11,"Monitor 24"" IPS",Monitores,Córdoba,Martín Gómez,5,225900
+2026-08-12,Teclado mecánico,Periféricos,Santa Fe,Andrés Vera,2,59550
+2026-08-14,SSD 500GB,Almacenamiento,Buenos Aires,Carla Ruiz,1,67950
+2026-08-15,Mouse inalámbrico,Periféricos,Mendoza,Julieta Moreno,3,20050
+2026-08-16,Pendrive 128GB,Almacenamiento,Córdoba,Martín Gómez,3,15300
+2026-08-16,SSD 500GB,Almacenamiento,Santa Fe,Andrés Vera,2,65500
+2026-08-17,SSD 500GB,Almacenamiento,Mendoza,Julieta Moreno,4,66150
+2026-08-17,Switch 8 puertos,Redes,Santa Fe,Andrés Vera,3,31950
+2026-08-18,Auriculares USB,Periféricos,Buenos Aires,Diego Paz,4,34100
+2026-08-18,"Notebook 15"" Ryzen 5",Notebooks,Buenos Aires,Carla Ruiz,3,944450
+2026-08-18,SSD 500GB,Almacenamiento,Buenos Aires,Carla Ruiz,2,67600
+2026-08-19,Mouse inalámbrico,Periféricos,Mendoza,Julieta Moreno,10,19750
+2026-08-20,Webcam Full HD,Periféricos,Córdoba,Martín Gómez,1,45000
+2026-08-21,Auriculares USB,Periféricos,Buenos Aires,Diego Paz,10,34600
+2026-08-21,Mouse inalámbrico,Periféricos,Tucumán,Pablo Ledesma,1,20600
+2026-08-21,Webcam Full HD,Periféricos,Buenos Aires,Carla Ruiz,3,44300
+2026-08-22,Mouse inalámbrico,Periféricos,Tucumán,Pablo Ledesma,2,19950
+2026-08-23,Auriculares USB,Periféricos,Córdoba,Lucía Fernández,10,34850
+2026-08-23,"Monitor 27"" 144Hz",Monitores,Tucumán,Pablo Ledesma,1,415800
+2026-08-23,Mouse inalámbrico,Periféricos,Buenos Aires,Sofía Luna,4,20250
+2026-08-24,"Monitor 24"" IPS",Monitores,Buenos Aires,Carla Ruiz,2,228650
+2026-08-24,Teclado mecánico,Periféricos,Buenos Aires,Carla Ruiz,4,56900
+2026-08-25,Teclado mecánico,Periféricos,Santa Fe,Andrés Vera,1,57150
+2026-08-26,"Monitor 24"" IPS",Monitores,Buenos Aires,Sofía Luna,3,232950
+2026-08-26,Teclado mecánico,Periféricos,Santa Fe,Andrés Vera,4,57700
+2026-08-27,Auriculares USB,Periféricos,Córdoba,Lucía Fernández,4,35100
+2026-08-27,Mouse inalámbrico,Periféricos,Mendoza,Julieta Moreno,3,19650
+2026-08-27,SSD 1TB,Almacenamiento,Santa Fe,Andrés Vera,4,104150
+2026-08-28,Switch 8 puertos,Redes,Santa Fe,Andrés Vera,3,32250
+2026-08-29,"Monitor 27"" 144Hz",Monitores,Santa Fe,Andrés Vera,3,418550
+2026-08-29,"Notebook Gamer 16""",Notebooks,Santa Fe,Andrés Vera,2,1771750
+2026-08-29,Switch 8 puertos,Redes,Buenos Aires,Carla Ruiz,6,31550
+2026-08-29,Teclado mecánico,Periféricos,Buenos Aires,Sofía Luna,3,59050
+2026-08-29,Teclado mecánico,Periféricos,Mendoza,Julieta Moreno,6,60100
+2026-08-30,"Monitor 27"" 144Hz",Monitores,Santa Fe,Andrés Vera,2,403050
+2026-08-30,Mouse inalámbrico,Periféricos,Buenos Aires,Diego Paz,3,20100
+2026-08-30,"Notebook Gamer 16""",Notebooks,Buenos Aires,Carla Ruiz,1,1744850
+2026-08-30,SSD 1TB,Almacenamiento,Santa Fe,Andrés Vera,10,109000
+2026-08-30,SSD 500GB,Almacenamiento,Córdoba,Lucía Fernández,2,65400
+2026-08-31,SSD 500GB,Almacenamiento,Córdoba,Lucía Fernández,4,68350
+2026-09-01,"Monitor 24"" IPS",Monitores,Córdoba,Martín Gómez,2,232700
+2026-09-01,SSD 500GB,Almacenamiento,Santa Fe,Andrés Vera,6,69250
+2026-09-03,"Monitor 24"" IPS",Monitores,Mendoza,Julieta Moreno,2,234350
+2026-09-05,Mouse inalámbrico,Periféricos,Córdoba,Lucía Fernández,2,20350
+2026-09-06,Mouse inalámbrico,Periféricos,Santa Fe,Andrés Vera,3,19850
+2026-09-07,"Monitor 24"" IPS",Monitores,Córdoba,Lucía Fernández,1,228950
+2026-09-07,"Notebook Gamer 16""",Notebooks,Santa Fe,Andrés Vera,1,1794950
+2026-09-09,Pendrive 128GB,Almacenamiento,Córdoba,Lucía Fernández,10,15650
+2026-09-09,Webcam Full HD,Periféricos,Buenos Aires,Carla Ruiz,3,45500
+2026-09-10,"Monitor 27"" 144Hz",Monitores,Córdoba,Martín Gómez,1,423450
+2026-09-10,Mouse inalámbrico,Periféricos,Córdoba,Lucía Fernández,4,20000
+2026-09-11,"Monitor 24"" IPS",Monitores,Buenos Aires,Carla Ruiz,1,232500
+2026-09-11,"Monitor 27"" 144Hz",Monitores,Córdoba,Martín Gómez,1,410350
+2026-09-11,"Monitor 27"" 144Hz",Monitores,Córdoba,Martín Gómez,1,412000
+2026-09-11,Pendrive 128GB,Almacenamiento,Tucumán,Pablo Ledesma,4,16200
+2026-09-12,Pendrive 128GB,Almacenamiento,Córdoba,Martín Gómez,4,16350
+2026-09-12,SSD 1TB,Almacenamiento,Córdoba,Lucía Fernández,2,107800
+2026-09-13,Mouse inalámbrico,Periféricos,Buenos Aires,Diego Paz,1,20000
+2026-09-14,SSD 500GB,Almacenamiento,Córdoba,Lucía Fernández,10,69800
+2026-09-15,Auriculares USB,Periféricos,Buenos Aires,Sofía Luna,1,34750
+2026-09-15,"Monitor 27"" 144Hz",Monitores,Córdoba,Lucía Fernández,2,410050
+2026-09-16,"Notebook Gamer 16""",Notebooks,Tucumán,Pablo Ledesma,1,1788100
+2026-09-17,"Monitor 24"" IPS",Monitores,Buenos Aires,Diego Paz,3,229700
+2026-09-17,Mouse inalámbrico,Periféricos,Buenos Aires,Carla Ruiz,2,19900
+2026-09-17,SSD 500GB,Almacenamiento,Buenos Aires,Sofía Luna,1,66350
+2026-09-18,Mouse inalámbrico,Periféricos,Córdoba,Martín Gómez,1,19750
+2026-09-19,Webcam Full HD,Periféricos,Buenos Aires,Carla Ruiz,10,43800
+2026-09-20,Router WiFi 6,Redes,Santa Fe,Andrés Vera,4,94750
+2026-09-20,Switch 8 puertos,Redes,Santa Fe,Andrés Vera,2,31850
+2026-09-21,"Monitor 24"" IPS",Monitores,Buenos Aires,Diego Paz,2,225400
+2026-09-21,"Monitor 24"" IPS",Monitores,Tucumán,Pablo Ledesma,5,227100
+2026-09-21,SSD 1TB,Almacenamiento,Córdoba,Martín Gómez,4,108150
+2026-09-21,Webcam Full HD,Periféricos,Buenos Aires,Carla Ruiz,3,44250
+2026-09-22,Switch 8 puertos,Redes,Buenos Aires,Diego Paz,4,31700
+2026-09-24,Pendrive 128GB,Almacenamiento,Tucumán,Pablo Ledesma,2,15800
+2026-09-24,SSD 1TB,Almacenamiento,Tucumán,Pablo Ledesma,3,109300
+2026-09-27,Auriculares USB,Periféricos,Mendoza,Julieta Moreno,6,34800
+2026-09-27,"Monitor 24"" IPS",Monitores,Buenos Aires,Diego Paz,3,229300
+2026-09-27,"Monitor 24"" IPS",Monitores,Tucumán,Pablo Ledesma,1,229400
+2026-09-29,SSD 1TB,Almacenamiento,Mendoza,Julieta Moreno,6,110250
+2026-09-30,Webcam Full HD,Periféricos,Buenos Aires,Carla Ruiz,2,46150
+2026-09-30,Webcam Full HD,Periféricos,Córdoba,Lucía Fernández,1,45000
+2026-10-02,Router WiFi 6,Redes,Buenos Aires,Sofía Luna,6,93550
+2026-10-03,Pendrive 128GB,Almacenamiento,Mendoza,Julieta Moreno,10,16100
+2026-10-03,Switch 8 puertos,Redes,Tucumán,Pablo Ledesma,3,31950
+2026-10-04,Mouse inalámbrico,Periféricos,Santa Fe,Andrés Vera,4,20400
+2026-10-06,Router WiFi 6,Redes,Buenos Aires,Diego Paz,2,95300
+2026-10-06,Switch 8 puertos,Redes,Buenos Aires,Diego Paz,4,32000
+2026-10-06,Switch 8 puertos,Redes,Córdoba,Lucía Fernández,6,32150
+2026-10-08,SSD 500GB,Almacenamiento,Buenos Aires,Sofía Luna,3,68500
+2026-10-08,Switch 8 puertos,Redes,Córdoba,Lucía Fernández,4,32250
+2026-10-09,"Monitor 27"" 144Hz",Monitores,Mendoza,Julieta Moreno,1,422100
+2026-10-10,"Monitor 27"" 144Hz",Monitores,Córdoba,Martín Gómez,1,430950
+2026-10-10,Teclado mecánico,Periféricos,Buenos Aires,Diego Paz,3,61200
+2026-10-13,Auriculares USB,Periféricos,Buenos Aires,Diego Paz,10,36050
+2026-10-13,Webcam Full HD,Periféricos,Santa Fe,Andrés Vera,10,45300
+2026-10-16,SSD 500GB,Almacenamiento,Buenos Aires,Diego Paz,4,67750
+2026-10-16,Switch 8 puertos,Redes,Buenos Aires,Sofía Luna,6,32200
+2026-10-16,Webcam Full HD,Periféricos,Buenos Aires,Sofía Luna,10,44950
+2026-10-17,Auriculares USB,Periféricos,Buenos Aires,Sofía Luna,4,35200
+2026-10-17,SSD 1TB,Almacenamiento,Buenos Aires,Diego Paz,4,107400
+2026-10-18,Mouse inalámbrico,Periféricos,Córdoba,Lucía Fernández,4,20600
+2026-10-18,SSD 1TB,Almacenamiento,Tucumán,Pablo Ledesma,4,106150
+2026-10-18,Teclado mecánico,Periféricos,Buenos Aires,Carla Ruiz,10,61100
+2026-10-19,"Notebook Gamer 16""",Notebooks,Tucumán,Pablo Ledesma,3,1784700
+2026-10-19,Teclado mecánico,Periféricos,Buenos Aires,Carla Ruiz,4,60200
+2026-10-20,Mouse inalámbrico,Periféricos,Mendoza,Julieta Moreno,10,20950
+2026-10-20,SSD 1TB,Almacenamiento,Buenos Aires,Diego Paz,6,106250
+2026-10-20,Teclado mecánico,Periféricos,Buenos Aires,Sofía Luna,2,59250
+2026-10-21,SSD 500GB,Almacenamiento,Buenos Aires,Carla Ruiz,10,67100
+2026-10-22,"Monitor 27"" 144Hz",Monitores,Tucumán,Pablo Ledesma,1,417050
+2026-10-22,Teclado mecánico,Periféricos,Santa Fe,Andrés Vera,2,60300
+2026-10-23,Pendrive 128GB,Almacenamiento,Buenos Aires,Carla Ruiz,1,16000
+2026-10-23,Switch 8 puertos,Redes,Buenos Aires,Sofía Luna,3,32050
+2026-10-24,Switch 8 puertos,Redes,Buenos Aires,Carla Ruiz,10,32950
+2026-10-24,Switch 8 puertos,Redes,Buenos Aires,Diego Paz,10,32700
+2026-10-25,"Monitor 24"" IPS",Monitores,Santa Fe,Andrés Vera,1,237850
+2026-10-25,Teclado mecánico,Periféricos,Santa Fe,Andrés Vera,3,60350
+2026-10-26,"Monitor 24"" IPS",Monitores,Tucumán,Pablo Ledesma,2,237700
+2026-10-27,Webcam Full HD,Periféricos,Mendoza,Julieta Moreno,2,45300
+2026-10-28,Auriculares USB,Periféricos,Tucumán,Pablo Ledesma,3,35050
+2026-10-28,"Monitor 27"" 144Hz",Monitores,Buenos Aires,Carla Ruiz,3,418500
+2026-10-28,Pendrive 128GB,Almacenamiento,Buenos Aires,Diego Paz,2,16200
+2026-10-28,Teclado mecánico,Periféricos,Tucumán,Pablo Ledesma,1,59850
+2026-10-30,Teclado mecánico,Periféricos,Córdoba,Martín Gómez,4,59300
+2026-11-01,SSD 500GB,Almacenamiento,Córdoba,Martín Gómez,6,67600
+2026-11-01,Webcam Full HD,Periféricos,Córdoba,Lucía Fernández,3,46600
+2026-11-03,Teclado mecánico,Periféricos,Buenos Aires,Diego Paz,2,60350
+2026-11-04,"Monitor 24"" IPS",Monitores,Santa Fe,Andrés Vera,5,234350
+2026-11-04,Router WiFi 6,Redes,Buenos Aires,Carla Ruiz,10,97650
+2026-11-04,Switch 8 puertos,Redes,Buenos Aires,Sofía Luna,3,32700
+2026-11-05,Mouse inalámbrico,Periféricos,Buenos Aires,Sofía Luna,2,20900
+2026-11-05,Router WiFi 6,Redes,Buenos Aires,Sofía Luna,3,94300
+2026-11-05,SSD 1TB,Almacenamiento,Buenos Aires,Sofía Luna,6,112650
+2026-11-06,Switch 8 puertos,Redes,Córdoba,Lucía Fernández,1,33150
+2026-11-07,"Notebook 15"" Ryzen 5",Notebooks,Córdoba,Martín Gómez,1,946700
+2026-11-07,"Notebook 15"" Ryzen 5",Notebooks,Mendoza,Julieta Moreno,5,985750
+2026-11-07,Pendrive 128GB,Almacenamiento,Mendoza,Julieta Moreno,2,15900
+2026-11-08,Mouse inalámbrico,Periféricos,Mendoza,Julieta Moreno,6,20450
+2026-11-09,Auriculares USB,Periféricos,Mendoza,Julieta Moreno,1,36450
+2026-11-09,Auriculares USB,Periféricos,Mendoza,Julieta Moreno,4,36450
+2026-11-10,"Notebook Gamer 16""",Notebooks,Buenos Aires,Diego Paz,1,1862200
+2026-11-10,Pendrive 128GB,Almacenamiento,Córdoba,Lucía Fernández,3,16100
+2026-11-10,SSD 500GB,Almacenamiento,Buenos Aires,Sofía Luna,10,68450
+2026-11-10,Webcam Full HD,Periféricos,Tucumán,Pablo Ledesma,4,46450
+2026-11-11,Switch 8 puertos,Redes,Santa Fe,Andrés Vera,3,32850
+2026-11-11,Webcam Full HD,Periféricos,Buenos Aires,Carla Ruiz,10,46400
+2026-11-12,"Monitor 24"" IPS",Monitores,Córdoba,Martín Gómez,1,240500
+2026-11-13,Webcam Full HD,Periféricos,Santa Fe,Andrés Vera,6,45200
+2026-11-15,Webcam Full HD,Periféricos,Buenos Aires,Sofía Luna,3,46150
+2026-11-16,Pendrive 128GB,Almacenamiento,Buenos Aires,Sofía Luna,4,15850
+2026-11-16,Webcam Full HD,Periféricos,Córdoba,Lucía Fernández,6,45350
+2026-11-17,"Notebook 15"" Ryzen 5",Notebooks,Córdoba,Lucía Fernández,1,978000
+2026-11-17,Router WiFi 6,Redes,Santa Fe,Andrés Vera,4,94500
+2026-11-18,Auriculares USB,Periféricos,Buenos Aires,Sofía Luna,3,35250
+2026-11-18,"Monitor 27"" 144Hz",Monitores,Tucumán,Pablo Ledesma,1,420950
+2026-11-18,Switch 8 puertos,Redes,Mendoza,Julieta Moreno,2,32950
+2026-11-19,Pendrive 128GB,Almacenamiento,Mendoza,Julieta Moreno,3,16300
+2026-11-19,Webcam Full HD,Periféricos,Buenos Aires,Diego Paz,1,46050
+2026-11-20,"Monitor 24"" IPS",Monitores,Córdoba,Martín Gómez,5,231850
+2026-11-20,"Monitor 27"" 144Hz",Monitores,Santa Fe,Andrés Vera,5,436250
+2026-11-20,"Notebook 14"" i5",Notebooks,Buenos Aires,Carla Ruiz,5,1045150
+2026-11-20,Teclado mecánico,Periféricos,Córdoba,Martín Gómez,6,62050
+2026-11-21,"Monitor 27"" 144Hz",Monitores,Buenos Aires,Carla Ruiz,2,426900
+2026-11-21,Router WiFi 6,Redes,Buenos Aires,Sofía Luna,6,95900
+2026-11-21,SSD 500GB,Almacenamiento,Buenos Aires,Diego Paz,3,69950
+2026-11-22,Teclado mecánico,Periféricos,Mendoza,Julieta Moreno,3,59400
+2026-11-23,SSD 1TB,Almacenamiento,Mendoza,Julieta Moreno,2,107550
+2026-11-24,Pendrive 128GB,Almacenamiento,Buenos Aires,Diego Paz,1,16500
+2026-11-24,Router WiFi 6,Redes,Buenos Aires,Sofía Luna,3,95100
+2026-11-24,SSD 500GB,Almacenamiento,Tucumán,Pablo Ledesma,4,68200
+2026-11-24,Webcam Full HD,Periféricos,Córdoba,Lucía Fernández,4,46800
