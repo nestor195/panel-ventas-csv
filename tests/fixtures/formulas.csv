@@ -1,0 +1,3 @@
+fecha,producto,unidades,precio
+2026-06-01,=cmd|calc,1,10
+2026-06-02,+SUMA(1),1,10
