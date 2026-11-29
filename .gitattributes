@@ -1,0 +1,4 @@
+# Que GitHub cuente el proyecto como PHP (el CSS y el HTML del front no entran en las estadisticas)
+*.css linguist-vendored
+*.html linguist-vendored
+*.sql linguist-vendored
