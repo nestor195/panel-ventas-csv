@@ -7,7 +7,7 @@ const compact = n => n >= 1e6 ? (n / 1e6).toLocaleString('es-AR', { maximumFract
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const fmtDate = d => d.split('-').reverse().join('/');
 const MONTHS = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
-const PALETTE = ['#0f766e', '#2563eb', '#d97706', '#9333ea', '#dc2626', '#0891b2', '#65a30d'];
+const PALETTE = [1, 2, 3, 4, 5, 6, 7].map(n => `var(--chart-${n})`);
 let page = 1, pages = 1;
 
 function toast(msg, err = false) {
@@ -54,13 +54,13 @@ function monthChart(data) {
   let g = '';
   for (let i = 0; i <= 4; i++) {
     const y = T + (H - T - B) * (1 - i / 4);
-    g += `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" stroke="#e2e8f0"/><text x="${L - 8}" y="${y + 4}" text-anchor="end" font-size="11" fill="#64748b">${compact(max * i / 4)}</text>`;
+    g += `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" class="chart-grid"/><text x="${L - 8}" y="${y + 4}" text-anchor="end" class="chart-axis">${compact(max * i / 4)}</text>`;
   }
   data.forEach((d, i) => {
     const h = (H - T - B) * d.revenue / max, x = L + i * bw + bw * 0.18, w = bw * 0.64, y = H - B - h;
     const [yy, mm] = d.month.split('-');
-    g += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="#0f766e"><title>${MONTHS[+mm - 1]} ${yy}: ${money(d.revenue)}</title></rect>
-      <text x="${x + w / 2}" y="${H - 10}" text-anchor="middle" font-size="11" fill="#64748b">${MONTHS[+mm - 1]}</text>`;
+    g += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" class="chart-bar"><title>${MONTHS[+mm - 1]} ${yy}: ${money(d.revenue)}</title></rect>
+      <text x="${x + w / 2}" y="${H - 10}" text-anchor="middle" class="chart-axis">${MONTHS[+mm - 1]}</text>`;
   });
   return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Facturación por mes">${g}</svg>`;
 }
@@ -70,7 +70,7 @@ function donut(items) {
   let off = 0, arcs = '';
   items.forEach((it, i) => {
     const len = C * it.revenue / total;
-    arcs += `<circle r="${R}" cx="90" cy="90" fill="none" stroke="${PALETTE[i % PALETTE.length]}" stroke-width="30" stroke-dasharray="${len} ${C - len}" stroke-dashoffset="${-off}" transform="rotate(-90 90 90)"><title>${esc(it.name)}: ${money(it.revenue)}</title></circle>`;
+    arcs += `<circle r="${R}" cx="90" cy="90" fill="none" style="stroke:${PALETTE[i % PALETTE.length]}" stroke-width="30" stroke-dasharray="${len} ${C - len}" stroke-dashoffset="${-off}" transform="rotate(-90 90 90)"><title>${esc(it.name)}: ${money(it.revenue)}</title></circle>`;
     off += len;
   });
   const legend = items.map((it, i) => `<div><span class="dot" style="background:${PALETTE[i % PALETTE.length]}"></span>${esc(it.name)} <strong>${Math.round(it.revenue * 100 / total)}%</strong></div>`).join('');
@@ -101,7 +101,7 @@ async function loadTable() {
   pages = d.pages;
   $('#table-count').textContent = d.total.toLocaleString('es-AR') + ' ventas';
   $('#sales-table').innerHTML = '<thead><tr><th>Fecha</th><th>Producto</th><th>Categoría</th><th>Región</th><th>Vendedor</th><th class="num">Unid.</th><th class="num">Precio</th><th class="num">Total</th></tr></thead><tbody>' +
-    d.rows.map(r => `<tr><td>${fmtDate(r.sold_on)}</td><td>${esc(r.product)}</td><td>${esc(r.category)}</td><td>${esc(r.region)}</td><td>${esc(r.seller)}</td><td class="num">${r.units}</td><td class="num">${money(r.unit_price)}</td><td class="num"><strong>${money2(r.total)}</strong></td></tr>`).join('') + '</tbody>';
+    d.rows.map(r => `<tr><td data-label="Fecha">${fmtDate(r.sold_on)}</td><td data-label="Producto">${esc(r.product)}</td><td data-label="Categoría">${esc(r.category)}</td><td data-label="Región">${esc(r.region)}</td><td data-label="Vendedor">${esc(r.seller)}</td><td class="num" data-label="Unid.">${r.units}</td><td class="num" data-label="Precio">${money(r.unit_price)}</td><td class="num" data-label="Total"><strong>${money2(r.total)}</strong></td></tr>`).join('') + '</tbody>';
   $('#page-info').textContent = `Página ${d.page} de ${d.pages}`;
   $('#prev').disabled = d.page <= 1; $('#next').disabled = d.page >= d.pages;
 }
@@ -126,7 +126,7 @@ $('#import-form').addEventListener('submit', async e => {
     const cls = r.rows_skipped ? 'warn' : 'ok';
     const errs = r.errors.length ? '<ul>' + r.errors.map(x => `<li>Fila ${x.row}: ${esc(x.reason)}</li>`).join('') + (r.rows_skipped > r.errors.length ? `<li>…y ${r.rows_skipped - r.errors.length} más</li>` : '') + '</ul>' : '';
     box.innerHTML = `<div class="result ${cls}"><strong>${esc(r.filename)}</strong>: ${r.rows_ok} filas importadas, ${r.rows_skipped} descartadas.${errs}</div>`;
-    $('#file').value = '';
+    $('#file').value = ''; syncFileName();
     page = 1; await loadFilters(); await refresh();
   } catch (err) {
     box.innerHTML = `<div class="result err">${esc(err.message)}</div>`;
@@ -142,3 +142,10 @@ $('#btn-reset').addEventListener('click', async () => {
 });
 
 loadFilters().then(refresh).catch(e => toast(e.message, true));
+
+// ---------- Selector de archivo: nombre elegido (el texto nativo del navegador sale en inglés) ----------
+function syncFileName() {
+  const input = $('#file'), label = $('#file-name');
+  label.textContent = input.files && input.files[0] ? input.files[0].name : 'Ningún archivo seleccionado';
+}
+$('#file').addEventListener('change', syncFileName);
