@@ -7,40 +7,46 @@
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Ir al contenido</a>
 <header class="topbar">
-  <div>
-    <h1>Panel de ventas</h1>
-    <span class="muted">Importá CSV o Excel, mirá los gráficos y exportá reportes · proyecto personal de demostración</span>
+  <div class="topbar-inner">
+    <div class="title-row"><h1>Panel de ventas</h1></div>
+    <span class="muted tagline">Importá CSV o Excel, mirá los gráficos y exportá reportes · proyecto personal de demostración</span>
   </div>
 </header>
 
-<main>
+<main id="main">
   <section class="card" id="import-card">
     <h2>Importar ventas</h2>
     <form id="import-form" class="import-row">
-      <input type="file" id="file" accept=".csv,.xlsx" required>
+      <div class="file-pick">
+        <input type="file" id="file" accept=".csv,.xlsx" required>
+        <label class="btn" for="file">Elegir archivo</label>
+        <span class="file-name" id="file-name" aria-live="polite">Ningún archivo seleccionado</span>
+      </div>
       <button class="btn primary" type="submit">Importar</button>
-      <span class="grow"></span>
+      <span class="sep"></span>
       <button type="button" class="btn small" id="btn-sample">Restaurar datos de ejemplo</button>
       <button type="button" class="btn small danger" id="btn-reset">Vaciar datos</button>
     </form>
-    <p class="hint">Columnas: <code>fecha</code>, <code>producto</code>, <code>unidades</code>, <code>precio</code> (obligatorias) y <code>categoria</code>, <code>region</code>, <code>vendedor</code> (opcionales). Acepta coma o punto y coma, fechas AAAA-MM-DD o DD/MM/AAAA y números como 1.234,50.</p>
-    <div id="import-result"></div>
+    <details class="hint"><summary>Formato aceptado</summary><p>Columnas: <code>fecha</code>, <code>producto</code>, <code>unidades</code>, <code>precio</code> (obligatorias) y <code>categoria</code>, <code>region</code>, <code>vendedor</code> (opcionales). Acepta coma o punto y coma, fechas AAAA-MM-DD o DD/MM/AAAA y números como 1.234,50.</p></details>
+    <div id="import-result" role="status"></div>
   </section>
 
-  <section class="filters card">
+  <section class="filters card" aria-label="Filtros y exportación">
     <label>Desde <input type="date" id="f-from"></label>
     <label>Hasta <input type="date" id="f-to"></label>
     <label>Región <select id="f-region"></select></label>
     <label>Categoría <select id="f-category"></select></label>
     <button class="btn" id="f-clear" type="button">Limpiar</button>
     <span class="grow"></span>
-    <div class="exports">
-      <span class="muted">Exportar:</span>
-      <a class="btn small" data-export="detail.csv">Detalle CSV</a>
-      <a class="btn small" data-export="detail.xlsx">Detalle Excel</a>
-      <a class="btn small" data-export="summary.csv">Resumen CSV</a>
-      <a class="btn small" data-export="summary.xlsx">Resumen Excel</a>
+    <div class="exports" role="group" aria-label="Exportar reportes">
+      <span class="export-group"><span>Detalle</span>
+        <a class="btn small" data-export="detail.csv">CSV</a>
+        <a class="btn small" data-export="detail.xlsx">Excel</a></span>
+      <span class="export-group"><span>Resumen</span>
+        <a class="btn small" data-export="summary.csv">CSV</a>
+        <a class="btn small" data-export="summary.xlsx">Excel</a></span>
     </div>
   </section>
 
@@ -60,12 +66,12 @@
 
     <div class="card table-wrap">
       <div class="table-head"><h2>Detalle de ventas</h2><span id="table-count" class="muted"></span></div>
-      <table id="sales-table"></table>
+      <table id="sales-table" aria-label="Detalle de ventas"></table>
       <div class="pager"><button class="btn small" id="prev">Anterior</button><span id="page-info" class="muted"></span><button class="btn small" id="next">Siguiente</button></div>
     </div>
   </div>
 </main>
-<div id="toast" class="toast hidden"></div>
+<div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 <script src="/app.js"></script>
 </body>
 </html>
