@@ -9,6 +9,15 @@ cómo manejo datos: **importación de planillas CSV y Excel** con validación,
 > producción, no contiene código de terceros ni datos reales: las ventas, los
 > productos y los nombres de ejemplo son ficticios.
 
+## Demo en vivo
+
+**https://nestor195.github.io/panel-ventas-csv/**
+
+Versión estática que corre entera en el navegador (carpeta `docs/`): importa
+CSV y Excel, valida, filtra, grafica y exporta sin servidor. Los datos que
+importes se guardan solo en tu navegador; arranca con los datos de ejemplo.
+La versión con servidor (PHP + MySQL/SQLite) está en la raíz del repo.
+
 ## Capturas
 
 ![Panel completo](screenshots/panel-completo.png)
@@ -59,6 +68,7 @@ panel-ventas-csv/
 ├── sql/
 │   ├── schema.mysql.sql
 │   └── schema.sqlite.sql
+├── docs/                   # Demo estática para GitHub Pages (JS en el navegador)
 ├── sample-data/            # CSV de ejemplo (430 ventas) y un Excel para probar
 ├── tests/
 │   ├── smoke.sh            # Prueba de humo de la API
