@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel de ventas · demo en vivo</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <h1>Panel de ventas <span class="badge">demo</span></h1>
+    <span class="muted">Importá CSV o Excel, mirá los gráficos y exportá reportes · proyecto personal de demostración</span>
+    <div class="demo-note">Versión estática: todo se procesa en tu navegador, ningún dato sale de tu máquina. <a href="https://github.com/nestor195/panel-ventas-csv">Ver el código en GitHub</a> (la versión con servidor usa PHP + MySQL).</div>
+  </div>
+</header>
+
+<main>
+  <section class="card" id="import-card">
+    <h2>Importar ventas</h2>
+    <form id="import-form" class="import-row">
+      <input type="file" id="file" accept=".csv,.xlsx" required>
+      <button class="btn primary" type="submit">Importar</button>
+      <span class="grow"></span>
+      <button type="button" class="btn small" id="btn-sample">Restaurar datos de ejemplo</button>
+      <button type="button" class="btn small danger" id="btn-reset">Vaciar datos</button>
+    </form>
+    <p class="hint">Columnas: <code>fecha</code>, <code>producto</code>, <code>unidades</code>, <code>precio</code> (obligatorias) y <code>categoria</code>, <code>region</code>, <code>vendedor</code> (opcionales). Acepta coma o punto y coma, fechas AAAA-MM-DD o DD/MM/AAAA y números como 1.234,50. Los datos se guardan solo en este navegador.</p>
+    <div id="import-result"></div>
+  </section>
+
+  <section class="filters card">
+    <label>Desde <input type="date" id="f-from"></label>
+    <label>Hasta <input type="date" id="f-to"></label>
+    <label>Región <select id="f-region"></select></label>
+    <label>Categoría <select id="f-category"></select></label>
+    <button class="btn" id="f-clear" type="button">Limpiar</button>
+    <span class="grow"></span>
+    <div class="exports">
+      <span class="muted">Exportar:</span>
+      <a class="btn small" data-export="detail.csv">Detalle CSV</a>
+      <a class="btn small" data-export="detail.xlsx">Detalle Excel</a>
+      <a class="btn small" data-export="summary.csv">Resumen CSV</a>
+      <a class="btn small" data-export="summary.xlsx">Resumen Excel</a>
+    </div>
+  </section>
+
+  <div id="empty" class="card empty hidden">No hay ventas con estos filtros. Importá un archivo o restaurá los datos de ejemplo.</div>
+
+  <div id="dash">
+    <div class="kpis" id="kpis"></div>
+    <div class="grid2">
+      <div class="card"><h2>Facturación por mes</h2><div id="chart-month"></div></div>
+      <div class="card"><h2>Por región</h2><div id="chart-region" class="donut-wrap"></div></div>
+    </div>
+    <div class="grid2 even">
+      <div class="card"><h2>Por categoría</h2><div id="chart-category"></div></div>
+      <div class="card"><h2>Top productos</h2><div id="top-products"></div></div>
+    </div>
+    <div class="card"><h2>Top vendedores</h2><div id="top-sellers" class="sellers"></div></div>
+
+    <div class="card table-wrap">
+      <div class="table-head"><h2>Detalle de ventas</h2><span id="table-count" class="muted"></span></div>
+      <table id="sales-table"></table>
+      <div class="pager"><button class="btn small" id="prev">Anterior</button><span id="page-info" class="muted"></span><button class="btn small" id="next">Siguiente</button></div>
+    </div>
+  </div>
+</main>
+<div id="toast" class="toast hidden"></div>
+<script src="app.js"></script>
+</body>
+</html>
